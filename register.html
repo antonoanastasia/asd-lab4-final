@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Εγγραφή – Κρατήσεις αιθουσών μελέτης</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="eggrafi">
+  <a class="skip" href="#kyrio">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="kefalida">
+    <div class="periektis kefalida-plegma">
+      <a class="logotypo" href="index.html">Κρατήσεις αιθουσών μελέτης</a>
+      <nav aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a href="index.html">Αναζήτηση</a></li>
+          <li><a href="kratiseis.html">Οι κρατήσεις μου</a></li>
+          <li id="account" class="logariasmos"><a href="login.html">Σύνδεση</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kyrio" class="periektis">
+    <h1>Εγγραφή</h1>
+    <p class="ypotitlos">Έχετε ήδη λογαριασμό; <a id="link-syndesis-eggrafi" href="login.html">Σύνδεση</a></p>
+
+    <section class="panel" aria-label="Στοιχεία νέου λογαριασμού">
+      <form id="forma-eggrafis" novalidate>
+        <div class="pedio">
+          <label for="eggrafi-onoma">Ονοματεπώνυμο</label>
+          <input type="text" id="eggrafi-onoma" name="name" autocomplete="name" maxlength="100" required aria-describedby="eggrafi-onoma-sfalma">
+          <p id="eggrafi-onoma-sfalma" class="sfalma-pediou"></p>
+        </div>
+        <div class="pedio">
+          <label for="eggrafi-email">Ιδρυματικό email</label>
+          <input type="email" id="eggrafi-email" name="email" autocomplete="email" required aria-describedby="eggrafi-email-sfalma">
+          <p id="eggrafi-email-sfalma" class="sfalma-pediou"></p>
+        </div>
+        <div class="pedio">
+          <label for="eggrafi-kodikos">Κωδικός</label>
+          <input type="password" id="eggrafi-kodikos" name="password" autocomplete="new-password" minlength="8" required aria-describedby="eggrafi-kodikos-odigia eggrafi-kodikos-sfalma">
+          <p id="eggrafi-kodikos-odigia" class="odigia-pediou">Τουλάχιστον 8 χαρακτήρες.</p>
+          <p id="eggrafi-kodikos-sfalma" class="sfalma-pediou"></p>
+        </div>
+        <p id="minima-eggrafis" class="sfalma-pediou minima-formas" role="alert"></p>
+        <button type="submit" class="koumpi">Δημιουργία λογαριασμού</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="ypo">
+    <div class="periektis">
+      <p>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία της βιβλιοθήκης.</p>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

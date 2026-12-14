@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Οι κρατήσεις μου – Κρατήσεις αιθουσών μελέτης</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kratiseis">
+  <a class="skip" href="#kyrio">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="kefalida">
+    <div class="periektis kefalida-plegma">
+      <a class="logotypo" href="index.html">Κρατήσεις αιθουσών μελέτης</a>
+      <nav aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a href="index.html">Αναζήτηση</a></li>
+          <li><a href="kratiseis.html" aria-current="page">Οι κρατήσεις μου</a></li>
+          <li id="account" class="logariasmos"><a href="login.html">Σύνδεση</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kyrio" class="periektis">
+    <p id="epideixi" class="epideixi" hidden>Λειτουργία επίδειξης: ο server δεν απαντά, οπότε τα δεδομένα είναι ψεύτικα και τίποτα δεν αποθηκεύεται.</p>
+
+    <h1>Οι κρατήσεις μου</h1>
+    <p class="ypotitlos">Οι κρατήσεις του λογαριασμού σας, από τη βάση δεδομένων του server.</p>
+
+    <section class="panel" aria-label="Οι κρατήσεις μου">
+      <div id="pinakas-kratiseon" class="pinakas-kylisi">
+        <table class="pinakas">
+          <caption class="sr-only">Οι κρατήσεις μου</caption>
+          <thead>
+            <tr>
+              <th scope="col">Κωδικός</th>
+              <th scope="col">Αίθουσα</th>
+              <th scope="col">Ημερομηνία</th>
+              <th scope="col">Ώρα</th>
+              <th scope="col">Ενέργεια</th>
+            </tr>
+          </thead>
+          <tbody id="soma-pinaka"></tbody>
+        </table>
+      </div>
+      <p id="minima-pinaka" class="minima" role="status"></p>
+      <p id="minima-akyrosis" class="minima" role="status"></p>
+    </section>
+
+    <section id="tmima-allagis" aria-labelledby="titlos-allagis">
+      <h2 id="titlos-allagis">Αλλαγή ημέρας ή ώρας</h2>
+      <div class="panel">
+        <form id="forma-allagis" novalidate>
+          <div class="pedio">
+            <label for="allagi-kodikos">Κωδικός κράτησης</label>
+            <input type="text" id="allagi-kodikos" name="code" placeholder="π.χ. ΚΡ-4821" required aria-describedby="allagi-kodikos-sfalma">
+            <p id="allagi-kodikos-sfalma" class="sfalma-pediou"></p>
+          </div>
+          <div class="pedio">
+            <label for="allagi-imera">Νέα ημερομηνία</label>
+            <input type="date" id="allagi-imera" name="date" required aria-describedby="allagi-imera-sfalma">
+            <p id="allagi-imera-sfalma" class="sfalma-pediou"></p>
+          </div>
+          <div class="pedio">
+            <label for="allagi-ora">Νέα ώρα</label>
+            <select id="allagi-ora" name="time">
+              <option>09:00</option>
+              <option>10:00</option>
+              <option>11:00</option>
+              <option>12:00</option>
+              <option>13:00</option>
+              <option>14:00</option>
+              <option>15:00</option>
+              <option>16:00</option>
+            </select>
+          </div>
+          <button type="submit" class="koumpi">Αλλαγή κράτησης</button>
+        </form>
+        <p id="minima-allagis" class="minima" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ypo">
+    <div class="periektis">
+      <p>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία της βιβλιοθήκης.</p>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Σύνδεση – Κρατήσεις αιθουσών μελέτης</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="syndesi">
+  <a class="skip" href="#kyrio">Μετάβαση στο περιεχόμενο</a>
+
+  <header class="kefalida">
+    <div class="periektis kefalida-plegma">
+      <a class="logotypo" href="index.html">Κρατήσεις αιθουσών μελέτης</a>
+      <nav aria-label="Κύρια πλοήγηση">
+        <ul>
+          <li><a href="index.html">Αναζήτηση</a></li>
+          <li><a href="kratiseis.html">Οι κρατήσεις μου</a></li>
+          <li id="account" class="logariasmos"><a href="login.html" aria-current="page">Σύνδεση</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="kyrio" class="periektis">
+    <h1>Σύνδεση</h1>
+    <p class="ypotitlos">Δεν έχετε λογαριασμό; <a id="link-eggrafis" href="register.html">Εγγραφή</a></p>
+
+    <section class="panel" aria-label="Στοιχεία σύνδεσης">
+      <form id="forma-syndesis" novalidate>
+        <div class="pedio">
+          <label for="syndesi-email">Ιδρυματικό email</label>
+          <input type="email" id="syndesi-email" name="email" autocomplete="email" required aria-describedby="syndesi-email-sfalma">
+          <p id="syndesi-email-sfalma" class="sfalma-pediou"></p>
+        </div>
+        <div class="pedio">
+          <label for="syndesi-kodikos">Κωδικός</label>
+          <input type="password" id="syndesi-kodikos" name="password" autocomplete="current-password" required aria-describedby="syndesi-kodikos-sfalma">
+          <p id="syndesi-kodikos-sfalma" class="sfalma-pediou"></p>
+        </div>
+        <p id="minima-syndesis" class="sfalma-pediou minima-formas" role="alert"></p>
+        <button type="submit" class="koumpi">Σύνδεση</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="ypo">
+    <div class="periektis">
+      <p>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία της βιβλιοθήκης.</p>
+    </div>
+  </footer>
+
+  <script src="account.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
